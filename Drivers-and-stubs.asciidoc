@@ -1,0 +1,9 @@
+The drivers and stubs directory contains files and directories which will help you create 'dummy' entities to test your ionserver installation. The different types of drivers and stubs available are : 
+
+* Create Credentials
+* Create and test registrations
+* Create and test Advertisements
+* Generate publish messages
+* Querying for entities
+
+The next few sections have an explanation for each of these.
