@@ -1,1 +1,1 @@
-Welcome to the ionserver wiki!
+We are working on completing the initial stage of checkin and creating a proper installer. We will update these pages after that. 
