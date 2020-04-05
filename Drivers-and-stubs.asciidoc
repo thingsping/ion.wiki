@@ -5,5 +5,9 @@ The drivers and stubs directory contains files and directories which will help y
 * Create and test Advertisements
 * Generate publish messages
 * Querying for entities
+* Create subscriptions for event-action relationship
+* Generate publish message to match event-action relationship
+* Use POLLCONTROL to check if appropriate actions are being triggered based on the events. 
 
-The next few sections have an explanation for each of these.
+
+A detailed explanation about how to use this can be found in the https://github.com/thingsping/ionserver/blob/master/drvstubs/README.MD[drvstubs folder]
